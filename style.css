@@ -1,0 +1,89 @@
+/* ===== GLOBAL ===== */
+body{
+     background: #DB9ED1;
+     font-family: 'Poppins','Arial',sans-serif;
+     font-size: 17px;
+     margin: 0;
+     padding: 0;
+}
+
+/* ===== TITRES ===== */
+h1,h2{
+     font-family: 'Courier New', Courier, monospace;
+}
+
+h1{
+     color:#0c1713;
+     font-size: 35px;
+}
+
+h2{
+     color: gold;
+     font-size: 24px;
+     font-weight: bold;
+}
+
+/* ===== LIENS ===== */
+a{
+     text-decoration: none;
+     color: #6B72E1;
+     font-weight: bold;
+     transition: 0.3s;
+}
+
+a:hover{
+     color: black;
+}
+
+/* ===== CARD WHITE ===== */
+.card-white{
+     background: white;
+     padding: 25px;
+     margin: 25px auto;
+     width: 80%;
+     max-width: 800px;
+     border-radius: 15px;
+     box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+     text-align: center;
+
+     /* Animation */
+     transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.card-white:hover{
+     transform: scale(1.04) translateY(-6px);
+     box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+}
+
+/* ===== IMAGE ===== */
+.img-circle{
+     width: 180px;
+     height: 180px;
+     border-radius: 50%;
+     object-fit: cover;
+}
+
+.shadowed{
+     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+#leader{
+     border: 5px solid gold;
+}
+
+/* ===== LIST INLINE ===== */
+.list-inline{
+     list-style: none;
+     padding: 0;
+}
+
+.list-inline li{
+     display: inline;
+     margin: 0 15px;
+}
+
+
+
+
+
+
